@@ -1,59 +1,123 @@
-<h1 align="center">E-Commerce Store 🛒</h1>
+# 🚀 Ghost EMI Platform
 
-![Demo App](/frontend/public/screenshot-for-readme.png)
+A full-stack financial management platform built using the MERN stack that helps users track expenses, manage EMIs, and analyze spending behavior.
 
-[Video Tutorial on Youtube](https://youtu.be/sX57TLIPNx8)
+---
 
-About This Course:
+## 🔥 Features
 
--   🚀 Project Setup
--   🗄️ MongoDB & Redis Integration
--   💳 Stripe Payment Setup
--   🔐 Robust Authentication System
--   🔑 JWT with Refresh/Access Tokens
--   📝 User Signup & Login
--   🛒 E-Commerce Core
--   📦 Product & Category Management
--   🛍️ Shopping Cart Functionality
--   💰 Checkout with Stripe
--   🏷️ Coupon Code System
--   👑 Admin Dashboard
--   📊 Sales Analytics
--   🎨 Design with Tailwind
--   🛒 Cart & Checkout Process
--   🔒 Security
--   🛡️ Data Protection
--   🚀Caching with Redis
--   ⌛ And a lot more...
+* 🧾 **Expense Tracking** – Add and manage daily transactions
+* 💳 **EMI Management** – Track active EMIs and due dates
+* 📊 **Dashboard Analytics** – Visual insights of spending patterns
+* 🔐 **Authentication** – Secure login & signup system
+* 🛒 **E-commerce Base System** – Product listing, cart, and checkout
+* 🚨 **Alerts System (Upcoming)** – Notifications for EMI deadlines
+* 🤖 **AI Detection (Upcoming)** – Detect unusual spending patterns
 
-### Setup .env file
+---
 
-```bash
-PORT=5000
-MONGO_URI=your_mongo_uri
+## 🛠️ Tech Stack
 
-UPSTASH_REDIS_URL=your_redis_url
+**Frontend:**
 
-ACCESS_TOKEN_SECRET=your_access_token_secret
-REFRESH_TOKEN_SECRET=your_refresh_token_secret
+* React.js
+* Tailwind CSS / CSS
 
-CLOUDINARY_CLOUD_NAME=your_cloud_name
-CLOUDINARY_API_KEY=your_api_key
-CLOUDINARY_API_SECRET=your_api_secret
+**Backend:**
 
-STRIPE_SECRET_KEY=your_stripe_secret_key
-CLIENT_URL=http://localhost:5173
-NODE_ENV=development
+* Node.js
+* Express.js
+
+**Database:**
+
+* MongoDB
+
+**Other Tools:**
+
+* JWT Authentication
+* REST APIs
+
+---
+
+## 📁 Project Structure
+
+```
+mern-ecommerce/
+│
+├── backend/        # Server-side logic
+├── frontend/       # React UI
+├── README.md
 ```
 
-### Run this app locally
+---
 
-```shell
-npm run build
+## ⚙️ Installation & Setup
+
+### 1. Clone the repository
+
+```
+git clone https://github.com/Priyansh-Techno/E-Commerce-store.git
+cd E-Commerce-store
 ```
 
-### Start the app
+### 2. Install dependencies
 
-```shell
-npm run start
+#### Backend:
+
 ```
+cd backend
+npm install
+```
+
+#### Frontend:
+
+```
+cd frontend
+npm install
+```
+
+---
+
+### 3. Run the project
+
+#### Start backend:
+
+```
+cd backend
+npm run dev
+```
+
+#### Start frontend:
+
+```
+cd frontend
+npm start
+```
+
+---
+
+## 📌 Future Improvements
+
+* 📲 SMS & Email Alerts
+* 🤖 AI-based anomaly detection
+* 📊 Advanced financial analytics
+* 💰 Credit score estimation
+
+---
+
+## 🙌 Acknowledgement
+
+This project is inspired by:
+https://github.com/burakorkmez/mern-ecommerce
+
+---
+
+## 👨‍💻 Author
+
+**Priyansh Gupta**
+
+---
+
+## ⭐ If you like this project
+
+Give it a ⭐ on GitHub!
